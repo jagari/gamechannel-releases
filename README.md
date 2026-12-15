@@ -1,6 +1,8 @@
 # GameChannel 다운로드
 
 GameChannel은 Apple Silicon Mac에서 Windows 게임을 실행하는 앱입니다.
+소개와 설치 안내: **[jagari.github.io/gamechannel-site](https://jagari.github.io/gamechannel-site/)**
+
 이 저장소는 배포 전용입니다. 앱 설치 파일(`.dmg`)과 자동 업데이트 정보(`appcast.xml`)를 [Releases](../../releases)에 올립니다.
 
 ## 시스템 요구 사항
